@@ -1,0 +1,35 @@
+.hub{
+    text-align: center;
+    background-color: green;
+}
+
+.yt input{
+margin-bottom: 15px;
+}
+.anor{
+    background-color: green;
+    color: white;
+}
+
+.olma{
+    width: 50%;
+    border-collapse: collapse;
+
+}
+
+th, td{
+    border: 0.5px solid black;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
